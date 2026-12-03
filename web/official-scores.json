@@ -3,30 +3,30 @@
   "selection_policy": "latest valid 00:00-06:00 JST forecast before session open; otherwise latest valid forecast before open",
   "interval_score_note": "N/A: forecast interval nominal coverage is not defined; coverage and relative width are reported separately.",
   "overall": {
-    "representative_samples": 94,
-    "comparison_population": 94,
+    "representative_samples": 95,
+    "comparison_population": 95,
     "small_sample": false,
     "forecasters": {
       "trend": {
-        "samples": 94,
-        "accuracy": 0.46808510638297873,
-        "mean_brier": 0.32903840031914894
+        "samples": 95,
+        "accuracy": 0.4631578947368421,
+        "mean_brier": 0.3316324588421053
       },
       "analog": {
-        "samples": 94,
-        "accuracy": 0.5638297872340425,
-        "mean_brier": 0.25787262021276597
+        "samples": 95,
+        "accuracy": 0.5684210526315789,
+        "mean_brier": 0.2576608427368421
       },
       "ensemble": {
-        "samples": 94,
-        "accuracy": 0.43617021276595747,
-        "mean_brier": 0.27516270021276595
+        "samples": 95,
+        "accuracy": 0.43157894736842106,
+        "mean_brier": 0.2763531308421053
       }
     },
     "range": {
-      "samples": 94,
-      "inside_rate": 0.7021276595744681,
-      "mean_width_close_ratio": 0.03498208278272983,
+      "samples": 95,
+      "inside_rate": 0.7052631578947368,
+      "mean_width_close_ratio": 0.03505124122426919,
       "nominal_coverage": null,
       "mean_interval_score": null
     }
@@ -62,30 +62,30 @@
       }
     },
     "dow": {
-      "representative_samples": 30,
-      "comparison_population": 30,
+      "representative_samples": 31,
+      "comparison_population": 31,
       "small_sample": false,
       "forecasters": {
         "trend": {
-          "samples": 30,
-          "accuracy": 0.4666666666666667,
-          "mean_brier": 0.311175264
+          "samples": 31,
+          "accuracy": 0.45161290322580644,
+          "mean_brier": 0.3197010283870968
         },
         "analog": {
-          "samples": 30,
-          "accuracy": 0.5666666666666667,
-          "mean_brier": 0.25758011366666667
+          "samples": 31,
+          "accuracy": 0.5806451612903226,
+          "mean_brier": 0.25694055387096776
         },
         "ensemble": {
-          "samples": 30,
-          "accuracy": 0.36666666666666664,
-          "mean_brier": 0.27190428833333335
+          "samples": 31,
+          "accuracy": 0.3548387096774194,
+          "mean_brier": 0.2756574922580645
         }
       },
       "range": {
-        "samples": 30,
-        "inside_rate": 0.7,
-        "mean_width_close_ratio": 0.02625708246389482,
+        "samples": 31,
+        "inside_rate": 0.7096774193548387,
+        "mean_width_close_ratio": 0.026750471246639148,
         "nominal_coverage": null,
         "mean_interval_score": null
       }
@@ -839,6 +839,29 @@
       "actual_close": 51257.3203125,
       "actual_in_predicted_range": true,
       "scored_at": "2026-12-03T08:47:39+00:00"
+    },
+    {
+      "forecast_file": "reports/live-forecast/2026-12-03T08-47-10Z.json",
+      "forecast_source_generated_at": "2026-12-03T08:47:10+00:00",
+      "market": "dow",
+      "target_session_date": "2026-12-03",
+      "trend_probability": 0.7586,
+      "trend_direction": "up",
+      "analog_probability": 0.4876,
+      "analog_direction": "down",
+      "ensemble_probability": 0.6231,
+      "trend_brier_contribution": 0.5754739600000001,
+      "analog_brier_contribution": 0.23775375999999998,
+      "ensemble_brier_contribution": 0.38825360999999997,
+      "forecast_support": 0.73,
+      "ensemble_direction": "up",
+      "actual_direction": "down",
+      "ensemble_correct": false,
+      "predicted_range_low": 50205.4994,
+      "predicted_range_high": 52331.1766,
+      "actual_close": 51156.87109375,
+      "actual_in_predicted_range": true,
+      "scored_at": "2026-12-03T21:40:05+00:00"
     },
     {
       "forecast_file": "reports/live-forecast/2026-10-14T22-57-42Z.json",
@@ -4447,6 +4470,22 @@
       "target_session_date": "2026-12-02",
       "forecast_file": "reports/live-forecast/2026-12-02T15-55-47Z.json",
       "generated_at": "2026-12-02T15:55:47+00:00",
+      "status": "excluded",
+      "reason": "generated_after_session_open"
+    },
+    {
+      "market": "dow",
+      "target_session_date": "2026-12-03",
+      "forecast_file": "reports/live-forecast/2026-12-03T08-47-10Z.json",
+      "generated_at": "2026-12-03T08:47:10+00:00",
+      "status": "selected",
+      "reason": "latest_before_open_fallback"
+    },
+    {
+      "market": "dow",
+      "target_session_date": "2026-12-03",
+      "forecast_file": "reports/live-forecast/2026-12-03T20-24-55Z.json",
+      "generated_at": "2026-12-03T20:24:55+00:00",
       "status": "excluded",
       "reason": "generated_after_session_open"
     }
