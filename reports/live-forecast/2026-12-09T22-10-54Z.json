@@ -1,0 +1,30 @@
+{
+  "source_generated_at": "2026-12-09T22:10:54+00:00",
+  "forecast": {
+    "generated_at": "2026-12-09T22:10:54+00:00",
+    "markets": [
+      {
+        "id": "dow",
+        "name": "NYダウ",
+        "current": 50735.17,
+        "up_probability": 0.4289,
+        "range_low": 49976.8355,
+        "range_high": 51505.0112,
+        "confidence": 0.8,
+        "weather": "rainy",
+        "risk": "normal",
+        "trend_probability": 0.3996,
+        "analog_probability": 0.4583,
+        "analog_count": 30,
+        "analog_mean_distance": 0.7192,
+        "analog_mean_next_return": -0.000568,
+        "last_data_date": "2026-12-09",
+        "next_session_date": "2026-12-10",
+        "trend_confidence": 0.8,
+        "analog_effective_sample_size": 28.8617,
+        "forecast_support": 0.7951,
+        "forecast_horizon_sessions": 1
+      }
+    ]
+  }
+}
