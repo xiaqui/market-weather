@@ -8055,5 +8055,28 @@
     "actual_close": 161.79299926757812,
     "actual_in_predicted_range": true,
     "scored_at": "2026-12-17T01:16:53+00:00"
+  },
+  {
+    "forecast_file": "reports/live-forecast/2026-12-15T14-54-25Z.json",
+    "forecast_source_generated_at": "2026-12-15T14:54:25+00:00",
+    "market": "nikkei",
+    "target_session_date": "2026-12-16",
+    "trend_probability": 0.3465,
+    "trend_direction": "down",
+    "analog_probability": 0.367,
+    "analog_direction": "down",
+    "ensemble_probability": 0.3568,
+    "trend_brier_contribution": 0.12006224999999998,
+    "analog_brier_contribution": 0.134689,
+    "ensemble_brier_contribution": 0.12730624000000001,
+    "forecast_support": 0.8824,
+    "ensemble_direction": "down",
+    "actual_direction": "down",
+    "ensemble_correct": true,
+    "predicted_range_low": 56615.1876,
+    "predicted_range_high": 59825.4954,
+    "actual_close": 58033.109375,
+    "actual_in_predicted_range": true,
+    "scored_at": "2026-12-17T02:37:43+00:00"
   }
 ]
