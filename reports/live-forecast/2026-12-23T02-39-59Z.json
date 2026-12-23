@@ -1,0 +1,52 @@
+{
+  "source_generated_at": "2026-12-23T02:39:59+00:00",
+  "forecast": {
+    "generated_at": "2026-12-23T02:39:59+00:00",
+    "markets": [
+      {
+        "id": "dow",
+        "name": "NYダウ",
+        "current": 49781.23,
+        "up_probability": 0.5743,
+        "range_low": 49081.738,
+        "range_high": 50490.6908,
+        "confidence": 0.6,
+        "weather": "partly_cloudy",
+        "risk": "normal",
+        "trend_probability": 0.6844,
+        "analog_probability": 0.4643,
+        "analog_count": 30,
+        "analog_mean_distance": 0.6773,
+        "analog_mean_next_return": -0.00034,
+        "last_data_date": "2026-12-22",
+        "next_session_date": "2026-12-23",
+        "trend_confidence": 0.6,
+        "analog_effective_sample_size": 29.8656,
+        "forecast_support": 0.6769,
+        "forecast_horizon_sessions": 1
+      },
+      {
+        "id": "usdjpy",
+        "name": "USD/JPY",
+        "current": 161.634,
+        "up_probability": 0.6537,
+        "range_low": 161.1474,
+        "range_high": 162.1221,
+        "confidence": 0.6,
+        "weather": "sunny",
+        "risk": "calm",
+        "trend_probability": 0.7621,
+        "analog_probability": 0.5453,
+        "analog_count": 30,
+        "analog_mean_distance": 0.6765,
+        "analog_mean_next_return": 0.000404,
+        "last_data_date": "2026-12-22",
+        "next_session_date": "2026-12-23",
+        "trend_confidence": 0.6,
+        "analog_effective_sample_size": 29.2993,
+        "forecast_support": 0.6845,
+        "forecast_horizon_sessions": 1
+      }
+    ]
+  }
+}
