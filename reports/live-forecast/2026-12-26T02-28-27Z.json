@@ -1,0 +1,52 @@
+{
+  "source_generated_at": "2026-12-26T02:28:27+00:00",
+  "forecast": {
+    "generated_at": "2026-12-26T02:28:27+00:00",
+    "markets": [
+      {
+        "id": "dow",
+        "name": "NYダウ",
+        "current": 50539.15,
+        "up_probability": 0.6811,
+        "range_low": 49824.4991,
+        "range_high": 51264.0514,
+        "confidence": 1.0,
+        "weather": "sunny",
+        "risk": "normal",
+        "trend_probability": 0.794,
+        "analog_probability": 0.5683,
+        "analog_count": 30,
+        "analog_mean_distance": 0.7668,
+        "analog_mean_next_return": 0.001996,
+        "last_data_date": "2026-12-24",
+        "next_session_date": "2026-12-28",
+        "trend_confidence": 1.0,
+        "analog_effective_sample_size": 29.7972,
+        "forecast_support": 0.8216,
+        "forecast_horizon_sessions": 1
+      },
+      {
+        "id": "gold",
+        "name": "GOLD",
+        "current": 3646.7,
+        "up_probability": 0.523,
+        "range_low": 3578.8824,
+        "range_high": 3715.8027,
+        "confidence": 0.6,
+        "weather": "cloudy",
+        "risk": "normal",
+        "trend_probability": 0.4097,
+        "analog_probability": 0.6363,
+        "analog_count": 30,
+        "analog_mean_distance": 0.7952,
+        "analog_mean_next_return": 0.00128,
+        "last_data_date": "2026-12-24",
+        "next_session_date": "2026-12-28",
+        "trend_confidence": 0.6,
+        "analog_effective_sample_size": 29.7788,
+        "forecast_support": 0.6642,
+        "forecast_horizon_sessions": 1
+      }
+    ]
+  }
+}
