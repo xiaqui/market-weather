@@ -7172,6 +7172,22 @@
       "generated_at": "2026-12-29T15:39:30+00:00",
       "status": "excluded",
       "reason": "generated_after_session_open"
+    },
+    {
+      "market": "nikkei",
+      "target_session_date": "2026-12-29",
+      "forecast_file": "reports/live-forecast/2026-12-29T02-44-43Z.json",
+      "generated_at": "2026-12-29T02:44:43+00:00",
+      "status": "excluded",
+      "reason": "generated_after_session_open"
+    },
+    {
+      "market": "nikkei",
+      "target_session_date": "2026-12-29",
+      "forecast_file": "reports/live-forecast/2026-12-29T04-17-47Z.json",
+      "generated_at": "2026-12-29T04:17:47+00:00",
+      "status": "excluded",
+      "reason": "generated_after_session_open"
     }
   ]
 }
